@@ -1,6 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+
+const projectTypes = [
+  { value: "residential", label: "Residential Construction" },
+  { value: "commercial", label: "Commercial Construction" },
+  { value: "development-advisory", label: "Development Advisory" },
+  { value: "owner-representation", label: "Owner Representation" },
+  { value: "construction-management", label: "Construction Management" },
+  { value: "other", label: "Other" },
+];
 
 const contactInfo = [
   {
@@ -33,6 +42,15 @@ export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState(false);
+  const projectTypeRef = useRef<HTMLSelectElement>(null);
+
+  // Pre-select the project type when arriving from a service page (?type=residential)
+  useEffect(() => {
+    const type = new URLSearchParams(window.location.search).get("type");
+    if (type && projectTypeRef.current && projectTypes.some((t) => t.value === type)) {
+      projectTypeRef.current.value = type;
+    }
+  }, []);
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -198,21 +216,20 @@ export default function ContactForm() {
                 </div>
 
                 <div>
-                  <label className="block text-sm text-gray-300 mb-1">
+                  <label htmlFor="project_type" className="block text-sm text-gray-300 mb-1">
                     Project Type
                   </label>
                   <select
+                    id="project_type"
                     name="project_type"
+                    ref={projectTypeRef}
+                    defaultValue=""
                     className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded text-foreground focus:outline-none focus:border-gold"
                   >
-                    <option value="">Select a service</option>
-                    <option value="construction-management">Construction Management</option>
-                    <option value="project-management">Project Management</option>
-                    <option value="design-development">Design & Development</option>
-                    <option value="real-estate-development">Real Estate Development</option>
-                    <option value="property-maintenance">Property Maintenance</option>
-                    <option value="financial-pro-forma">Financial Pro Forma</option>
-                    <option value="other">Other</option>
+                    <option value="">Select a project type</option>
+                    {projectTypes.map((t) => (
+                      <option key={t.value} value={t.value}>{t.label}</option>
+                    ))}
                   </select>
                 </div>
 

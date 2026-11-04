@@ -1,12 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
+import { sectorServices, advisoryServices } from "@/lib/services";
 
-const services = [
-  { name: "Development Advisory", href: "/services/development-advisory" },
-  { name: "Owner Representation", href: "/services/owner-representation" },
-  { name: "Construction Management", href: "/services/construction-management" },
-  { name: "General Contracting", href: "/services/general-contracting" },
-];
+const services = [...sectorServices, ...advisoryServices];
 
 const areas = [
   { name: "Los Angeles", href: "/areas/los-angeles" },
@@ -31,9 +27,9 @@ export default function Footer() {
               className="h-12 w-auto mb-4"
             />
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
-              Full-service general contractor and real estate development firm
-              serving Los Angeles and Southern California. Licensed, bonded, and
-              insured.
+              Residential and commercial general contractor and real estate
+              development firm serving Los Angeles and Southern California.
+              Licensed, bonded, and insured.
             </p>
             <p className="text-gray-400 text-sm">
               CA Contractor License #1118216

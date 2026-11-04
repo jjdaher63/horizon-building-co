@@ -5,14 +5,15 @@ const BASE_URL = "https://horizonbldgco.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const services = [
+    "residential-construction",
+    "commercial-construction",
     "development-advisory",
     "owner-representation",
     "construction-management",
-    "general-contracting",
   ];
 
   const luxuryResidentialPage = {
-    url: `${BASE_URL}/services/general-contracting/luxury-residential`,
+    url: `${BASE_URL}/services/residential-construction/luxury-residential`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.9,

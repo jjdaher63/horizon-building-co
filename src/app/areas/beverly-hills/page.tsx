@@ -1,5 +1,6 @@
 import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
+import { areaServiceHref } from "@/lib/services";
 
 export const metadata = createMetadata({
   title: "General Contractor Beverly Hills",
@@ -75,12 +76,16 @@ export default function BeverlyHillsPage() {
               "Seismic Retrofitting",
               "Commercial Build-Outs",
             ].map((service) => (
-              <div
+              <Link
                 key={service}
-                className="p-6 rounded-lg border border-gray-700 bg-gray-800/50"
+                href={areaServiceHref(service)}
+                className="group p-6 rounded-lg border border-gray-700 bg-gray-800/50 hover:border-gold/50 hover:bg-gray-800 transition-all"
               >
-                <p className="font-medium">{service}</p>
-              </div>
+                <p className="font-medium group-hover:text-gold transition-colors">{service}</p>
+                <p className="text-xs text-gold mt-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                  Learn more →
+                </p>
+              </Link>
             ))}
           </div>
         </div>

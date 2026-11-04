@@ -5,7 +5,7 @@ export const metadata = createMetadata({
   title: "Luxury Residential General Contractor",
   description:
     "Horizon Building Company builds custom luxury homes and high-end residences across Los Angeles — Hollywood Hills, Beverly Hills, Bel Air, Malibu, and the Westside. Principal-led construction with $600M+ of institutional project experience.",
-  path: "/services/general-contracting/luxury-residential",
+  path: "/services/residential-construction/luxury-residential",
 });
 
 const scope = [
@@ -71,6 +71,13 @@ export default function LuxuryResidentialPage() {
       <section className="py-24 bg-gray-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
+            <nav aria-label="Breadcrumb" className="text-sm text-gray-400 mb-6">
+              <Link href="/services" className="hover:text-gold">Services</Link>
+              <span className="mx-2">/</span>
+              <Link href="/services/residential-construction" className="hover:text-gold">Residential Construction</Link>
+              <span className="mx-2">/</span>
+              <span>Luxury Residential</span>
+            </nav>
             <p className="text-gold uppercase tracking-wider text-sm font-medium mb-3">
               Luxury Residential Construction
             </p>
@@ -180,11 +187,11 @@ export default function LuxuryResidentialPage() {
             provide a detailed proposal for construction services.
           </p>
           <p className="text-gray-400 mb-8">
-            Have questions about{" "}
-            <Link href="/services/general-contracting" className="text-gold hover:text-gold-light">
-              general contracting services
+            Interested in our full scope of{" "}
+            <Link href="/services/residential-construction" className="text-gold hover:text-gold-light">
+              residential construction
             </Link>
-            {" "}or want to learn more about our full scope of residential work? We are happy
+            {" "}— renovations, ADUs, multifamily, and more? We are happy
             to discuss your project at any stage of planning.
           </p>
           <Link
@@ -213,7 +220,7 @@ export default function LuxuryResidentialPage() {
               "Luxury residential general contracting in Los Angeles including custom ground-up homes, estate renovations, whole-home remodels, and high-end residential construction across Hollywood Hills, Beverly Hills, Bel Air, Malibu, and the Westside.",
             areaServed: { "@type": "City", name: "Los Angeles" },
             serviceType: "Luxury Residential General Contracting",
-            url: "https://horizonbldgco.com/services/general-contracting/luxury-residential",
+            url: "https://horizonbldgco.com/services/residential-construction/luxury-residential",
           }),
         }}
       />

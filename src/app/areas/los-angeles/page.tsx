@@ -70,12 +70,12 @@ export default function LosAngelesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { label: "Construction Management", href: "/services/construction-management" },
-              { label: "General Contracting", href: "/services/general-contracting" },
-              { label: "Luxury Residential Construction", href: "/services/general-contracting/luxury-residential" },
-              { label: "Custom Home Construction", href: "/services/general-contracting/luxury-residential" },
-              { label: "Tenant Improvements", href: "/services/general-contracting" },
-              { label: "Multifamily Development", href: "/services/development-advisory" },
-              { label: "ADU Construction", href: "/services/general-contracting/luxury-residential" },
+              { label: "Residential Construction", href: "/services/residential-construction" },
+              { label: "Commercial Construction", href: "/services/commercial-construction" },
+              { label: "Luxury Residential Construction", href: "/services/residential-construction/luxury-residential" },
+              { label: "Tenant Improvements", href: "/services/commercial-construction" },
+              { label: "Multifamily Construction", href: "/services/residential-construction" },
+              { label: "ADU Construction", href: "/services/residential-construction" },
               { label: "Owner Representation", href: "/services/owner-representation" },
               { label: "Development Advisory", href: "/services/development-advisory" },
             ].map((service) => (

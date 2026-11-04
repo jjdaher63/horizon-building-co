@@ -25,7 +25,17 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/services/property-maintenance",
-        destination: "/services/general-contracting",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/general-contracting",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/general-contracting/luxury-residential",
+        destination: "/services/residential-construction/luxury-residential",
         permanent: true,
       },
     ];

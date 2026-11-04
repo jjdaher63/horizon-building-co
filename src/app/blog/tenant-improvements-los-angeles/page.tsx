@@ -197,7 +197,7 @@ export default function TenantImprovementsPost() {
           <h2 className="text-xl font-bold text-foreground pt-4">Make Cost Decisions While the Design Is Flexible</h2>
           <p>
             Bring your{" "}
-            <Link href="/services/general-contracting" className="text-gold hover:text-gold-light">
+            <Link href="/services/commercial-construction" className="text-gold hover:text-gold-light">
               contractor
             </Link>{" "}
             into the design conversation early enough to evaluate construction methods,

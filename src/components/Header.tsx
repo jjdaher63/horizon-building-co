@@ -3,13 +3,14 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useRef, useEffect } from "react";
+import { sectorServices, advisoryServices } from "@/lib/services";
 
-const serviceLinks = [
-  { name: "Development Advisory", href: "/services/development-advisory" },
-  { name: "Owner Representation", href: "/services/owner-representation" },
-  { name: "Construction Management", href: "/services/construction-management" },
-  { name: "General Contracting", href: "/services/general-contracting" },
+const serviceGroups = [
+  { label: "What We Build", links: sectorServices },
+  { label: "Development & Advisory", links: advisoryServices },
 ];
+
+const serviceLinks = [...sectorServices, ...advisoryServices];
 
 const navLinks = [
   { name: "Home", href: "/" },
@@ -58,8 +59,9 @@ export default function Header() {
               link.children ? (
                 <div key={link.name} className="relative" ref={dropdownRef}>
                   <button
-                    onClick={() => setServicesOpen((o) => !o)}
+                    onClick={() => setServicesOpen(true)}
                     onMouseEnter={() => setServicesOpen(true)}
+                    onKeyDown={(e) => e.key === "Escape" && setServicesOpen(false)}
                     className="flex items-center gap-1 text-sm font-medium text-gray-400 hover:text-gold transition-colors"
                     aria-expanded={servicesOpen}
                   >
@@ -77,25 +79,37 @@ export default function Header() {
                   {servicesOpen && (
                     <div
                       onMouseLeave={() => setServicesOpen(false)}
-                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 bg-white border border-gray-200 rounded-lg shadow-lg py-2 z-50"
+                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[34rem] bg-white border border-gray-200 rounded-lg shadow-lg p-4 z-50"
                     >
+                      <div className="grid grid-cols-2 gap-4">
+                        {serviceGroups.map((group, i) => (
+                          <div key={group.label} className={i > 0 ? "border-l border-gray-100 pl-4" : ""}>
+                            <p className="px-3 pb-2 text-xs uppercase tracking-wider text-gray-400 font-semibold">
+                              {group.label}
+                            </p>
+                            {group.links.map((child) => (
+                              <Link
+                                key={child.href}
+                                href={child.href}
+                                onClick={() => setServicesOpen(false)}
+                                className="block px-3 py-2 rounded hover:bg-gray-50 group/item"
+                              >
+                                <span className="block text-sm font-medium text-foreground group-hover/item:text-gold transition-colors">
+                                  {child.name}
+                                </span>
+                                <span className="block text-xs text-gray-400 mt-0.5">{child.blurb}</span>
+                              </Link>
+                            ))}
+                          </div>
+                        ))}
+                      </div>
                       <Link
                         href={link.href}
                         onClick={() => setServicesOpen(false)}
-                        className="block px-4 py-2 text-xs uppercase tracking-wider text-gray-400 font-semibold border-b border-gray-100 hover:text-gold transition-colors"
+                        className="block mt-3 pt-3 px-3 border-t border-gray-100 text-xs uppercase tracking-wider text-gold font-semibold hover:text-gold-light transition-colors"
                       >
-                        All Services
+                        All Services &rarr;
                       </Link>
-                      {link.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          onClick={() => setServicesOpen(false)}
-                          className="block px-4 py-2.5 text-sm text-gray-600 hover:text-gold hover:bg-gray-50 transition-colors"
-                        >
-                          {child.name}
-                        </Link>
-                      ))}
                     </div>
                   )}
                 </div>
@@ -165,15 +179,22 @@ export default function Header() {
                       >
                         All Services
                       </Link>
-                      {link.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          onClick={() => { setMobileOpen(false); setMobileServicesOpen(false); }}
-                          className="block py-1.5 text-sm text-gray-400 hover:text-gold"
-                        >
-                          {child.name}
-                        </Link>
+                      {serviceGroups.map((group) => (
+                        <div key={group.label} className="pt-2">
+                          <p className="text-xs uppercase tracking-wider text-gray-400 font-semibold py-1">
+                            {group.label}
+                          </p>
+                          {group.links.map((child) => (
+                            <Link
+                              key={child.href}
+                              href={child.href}
+                              onClick={() => { setMobileOpen(false); setMobileServicesOpen(false); }}
+                              className="block py-1.5 text-sm text-gray-400 hover:text-gold"
+                            >
+                              {child.name}
+                            </Link>
+                          ))}
+                        </div>
                       ))}
                     </div>
                   )}

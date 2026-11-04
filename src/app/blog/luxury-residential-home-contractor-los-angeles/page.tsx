@@ -220,7 +220,7 @@ export default function LuxuryResidentialContractorPost() {
           </p>
           <p>
             A{" "}
-            <Link href="/services/general-contracting/luxury-residential" className="text-gold hover:text-gold-light">
+            <Link href="/services/residential-construction/luxury-residential" className="text-gold hover:text-gold-light">
               luxury residential general contractor
             </Link>{" "}
             who knows the local permitting landscape can compress the approval
@@ -231,7 +231,7 @@ export default function LuxuryResidentialContractorPost() {
           <h2 className="text-xl font-bold text-foreground pt-4">Ask the Right Questions</h2>
           <p>
             Before committing to a{" "}
-            <Link href="/services/general-contracting" className="text-gold hover:text-gold-light">
+            <Link href="/services/residential-construction" className="text-gold hover:text-gold-light">
               general contractor
             </Link>{" "}
             for a luxury residential project, work through these questions in your
@@ -259,7 +259,7 @@ export default function LuxuryResidentialContractorPost() {
             </h3>
             <p className="text-gray-400 mb-6">
               Horizon Building Company provides{" "}
-              <Link href="/services/general-contracting/luxury-residential" className="text-gold hover:text-gold-light">
+              <Link href="/services/residential-construction/luxury-residential" className="text-gold hover:text-gold-light">
                 luxury residential general contracting
               </Link>{" "}
               across Los Angeles. Our principals bring $600M+ in institutional construction

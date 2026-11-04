@@ -3,6 +3,7 @@ export interface Project {
   title: string;
   location: string;
   type: string;
+  sector: "residential" | "commercial";
   description: string;
   longDescription: string;
   highlights: string[];
@@ -17,6 +18,7 @@ export const projects: Project[] = [
     title: "Bienveneda Estate Restoration",
     location: "Pacific Palisades, CA",
     type: "Fire Restoration",
+    sector: "residential",
     description: "Major fire restoration of a 6,000 SF Country French Traditional estate in a gated Palisades community.",
     longDescription:
       "A major fire restoration of a 6,000 square foot Country French Traditional residence in a gated Pacific Palisades community. The project returned a classic estate to its original character, restoring the architecture, interior finishes, and refined detailing that define the Country French style. Horizon managed the work from assessment and budgeting through reconstruction and closeout, bringing institutional-level preconstruction and field execution to a complex, high-stakes restoration.",
@@ -48,6 +50,7 @@ export const projects: Project[] = [
     title: "Outpost Estates",
     location: "Hollywood Hills, CA",
     type: "Luxury Renovation",
+    sector: "residential",
     description: "High-end modern residence in the prestigious Hollywood Hills.",
     longDescription:
       "A comprehensive luxury renovation of a mid-century residence in the exclusive Outpost Estates neighborhood. The project transformed the home with modern finishes, open-concept living spaces, and seamless indoor-outdoor flow while preserving the architectural character of the original structure. Premium materials and meticulous craftsmanship define every detail of this Hollywood Hills showpiece.",
@@ -70,6 +73,7 @@ export const projects: Project[] = [
     title: "Pearl Street Residence",
     location: "Santa Monica, CA",
     type: "Luxury Single-Family",
+    sector: "residential",
     description: "Complete gut renovation with premium finishes throughout.",
     longDescription:
       "A full-scale gut renovation of a single-family residence in one of Santa Monica's most desirable neighborhoods. Every surface was reimagined with designer-grade finishes, custom millwork, and luxury fixtures. The project included a complete kitchen redesign, spa-inspired bathrooms, a primary suite with custom built-ins, and extensive landscape improvements to create resort-style outdoor living spaces.",
@@ -92,6 +96,7 @@ export const projects: Project[] = [
     title: "Doran Townhomes",
     location: "Los Angeles, CA",
     type: "Multifamily Development",
+    sector: "residential",
     description: "Ground-up construction of modern townhome community.",
     longDescription:
       "A ground-up multifamily development delivering a collection of contemporary townhomes in a prime Los Angeles location. The project features clean modern architecture, efficient unit layouts, private outdoor spaces, and premium interior finishes. Designed for today's urban lifestyle with open floor plans, abundant natural light, and low-maintenance materials throughout.",
@@ -122,6 +127,7 @@ export const projects: Project[] = [
     title: "Westmount",
     location: "West Hollywood, CA",
     type: "Ground-Up Condominium",
+    sector: "residential",
     description: "Ground-up condominium building with a striking contemporary mixed-material facade.",
     longDescription:
       "A ground-up condominium development in the heart of West Hollywood, delivering a collection of for-sale residences behind a bold mixed-material facade of dark metal, concrete, and wood. Built from the ground up on an infill site, the building balances dramatic architectural expression with refined interior living spaces. Floor-to-ceiling glazing, rooftop terraces, and high-end finishes create sophisticated urban residences that stand out on one of WeHo's premier streets.",
@@ -145,6 +151,7 @@ export const projects: Project[] = [
     title: "Allesandro Street",
     location: "Los Angeles, CA",
     type: "Multifamily Development",
+    sector: "residential",
     description: "Modern multifamily development with balconies and wood accents.",
     longDescription:
       "A modern multifamily development on Allesandro Street in Los Angeles featuring a contemporary design with private balconies, wood accent cladding, and efficient unit layouts. The project delivers quality workforce housing with thoughtful amenities and durable, attractive finishes designed to perform in the Los Angeles rental market.",
@@ -168,6 +175,7 @@ export const projects: Project[] = [
     title: "Laya Restaurant",
     location: "Los Angeles, CA",
     type: "Commercial Build-Out",
+    sector: "commercial",
     description: "Mediterranean-inspired restaurant with stunning outdoor dining experience.",
     longDescription:
       "A full commercial build-out for Laya, a Mediterranean-inspired restaurant in Los Angeles. The project transformed the space into an atmospheric dining destination featuring arched stone alcoves, ambient lighting, an open-air patio with string lights, and custom millwork throughout. The design creates an intimate yet vibrant atmosphere that transports guests to the Mediterranean coast.",

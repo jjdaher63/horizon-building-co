@@ -50,7 +50,7 @@ export const jsonLd = {
     url: BASE_URL,
     logo: `${BASE_URL}/images/logo.png`,
     description:
-      "Full-service general contractor and real estate development firm in Los Angeles specializing in construction management, design-build, and value-add multifamily projects.",
+      "Licensed residential and commercial general contractor and real estate development firm in Los Angeles — custom homes, renovations, multifamily, tenant improvements, and restaurant build-outs, plus development advisory and owner representation.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Los Angeles",
