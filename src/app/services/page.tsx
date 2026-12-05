@@ -125,7 +125,7 @@ export default function ServicesPage() {
               Horizon Building Company is a licensed general contractor (CSLB
               #1118216) for residential and commercial construction. With over
               $600 million in combined project experience, our principals bring
-              institutional-level expertise from firms like Clark Construction to
+              institutional-level expertise from large-scale projects to
               every engagement.
             </p>
             <p className="text-gray-400 leading-relaxed">

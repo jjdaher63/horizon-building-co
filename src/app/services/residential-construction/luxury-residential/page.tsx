@@ -95,8 +95,8 @@ export default function LuxuryResidentialPage() {
             </p>
             <p className="text-gray-400 leading-relaxed mb-6">
               Our principals — John J. Daher and William W. Daher — bring more than
-              $600 million in combined construction experience from Clark Construction
-              and institutional real estate firms. That depth of experience means we
+              $600 million in combined construction experience from large-scale
+              institutional construction and real estate firms. That depth of experience means we
               apply the systems, documentation standards, and accountability structures
               of a large commercial builder to every custom home we deliver. Clients
               get institutional quality with direct, principal-led engagement.

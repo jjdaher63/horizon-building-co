@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata = createMetadata({
   title: "About Us",
   description:
-    "Meet the team behind Horizon Building Company. Over $600M in combined construction and development experience. Licensed Los Angeles general contractor with institutional-level expertise from Clark Construction.",
+    "Meet the team behind Horizon Building Company. Over $600M in combined construction and development experience. Licensed Los Angeles general contractor with institutional-level construction expertise.",
   path: "/about",
 });
 
@@ -78,7 +78,7 @@ export default function AboutPage() {
             </p>
             <p className="text-gray-400 leading-relaxed mb-6">
               Founded by principals with institutional construction backgrounds
-              at firms like Clark Construction, we bring large-firm capability
+              on large-scale commercial projects, we bring large-firm capability
               with boutique-firm attention. Our team has collectively managed over
               $600 million in construction projects ranging from luxury single-family
               homes to large-scale multifamily developments and commercial builds.

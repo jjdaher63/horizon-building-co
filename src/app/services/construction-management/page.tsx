@@ -53,7 +53,7 @@ const included = [
 
 const reasons = [
   "Over $600M in combined construction management experience across institutional, commercial, and residential projects",
-  "Principals previously managed projects at Clark Construction, one of the nation's largest general contractors",
+  "Principals previously managed large-scale institutional projects for one of the nation's largest general contractors",
   "Hands-on ownership involvement on every project ensures accountability and rapid decision-making",
   "Licensed California general contractor (#1118216) with deep knowledge of local codes, permitting, and inspection requirements",
   "Transparent communication with weekly reporting, open-book accounting, and real-time budget visibility",
@@ -86,8 +86,8 @@ export default function ConstructionManagementPage() {
               Our construction management approach is built on institutional-level
               processes refined through over $600 million in project delivery.
               Principals John J. Daher and William W. Daher bring hands-on
-              experience from Clark Construction, one of the nation&apos;s largest
-              general contractors, applying those same rigorous standards to every
+              experience from large-scale institutional construction, applying
+              those same rigorous standards to every
               project regardless of size.
             </p>
             <p className="text-gray-400 leading-relaxed mb-6">

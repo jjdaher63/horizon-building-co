@@ -59,7 +59,7 @@ const included = [
 const reasons = [
   "Over $600M in combined development and construction experience across Southern California",
   "Deep relationships with LA city departments, planning agencies, and municipal bodies",
-  "Principals bring institutional processes from Clark Construction to every advisory engagement",
+  "Principals bring institutional construction processes to every advisory engagement",
   "Independent perspective — our interests are aligned with yours, not with any design or construction firm",
   "Integrated understanding of how development decisions affect construction cost and schedule",
   "Proven track record guiding complex projects through entitlements and permitting in Los Angeles",

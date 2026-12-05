@@ -54,7 +54,7 @@ const included = [
 const reasons = [
   "Principal involvement on every project — you work directly with John or William Daher, not a project manager you have never met",
   "Transparent, open-book budgeting with detailed line-item estimates and no surprises on cost or schedule",
-  "Institutional processes from Clark Construction applied to your home: scheduling rigor, documentation, and subcontractor accountability",
+  "Institutional construction processes applied to your home: scheduling rigor, documentation, and subcontractor accountability",
   "LADBS and local permitting managed for you, from plan check through final inspection",
   "Licensed California General Contractor (B-License #1118216), bonded and insured",
 ];
@@ -83,7 +83,7 @@ export default function ResidentialConstructionPage() {
             <p className="text-lg text-gray-300 leading-relaxed mb-8">
               Custom homes, renovations, rebuilds, and multifamily communities —
               built with the cost control and scheduling discipline our
-              principals brought from Clark Construction.
+              principals brought from large-scale institutional construction.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link

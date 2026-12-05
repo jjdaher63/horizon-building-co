@@ -135,7 +135,7 @@ export default function HomePage() {
             <h2 className="text-3xl sm:text-4xl font-bold">What We Build</h2>
             <p className="mt-4 text-gray-400 max-w-2xl mx-auto">
               Licensed general contracting for homes and commercial spaces, backed
-              by institutional-level experience at firms like Clark Construction.
+              by institutional-level experience on large-scale projects.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">

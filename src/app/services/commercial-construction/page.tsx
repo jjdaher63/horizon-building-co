@@ -7,7 +7,7 @@ import ProjectCard from "@/components/ProjectCard";
 export const metadata = createMetadata({
   title: "Commercial Construction Contractor Los Angeles",
   description:
-    "Licensed commercial general contractor in Los Angeles for tenant improvements, restaurant build-outs, retail, office, industrial, and mixed-use construction. Principals from Clark Construction with $600M+ in combined project experience.",
+    "Licensed commercial general contractor in Los Angeles for tenant improvements, restaurant build-outs, retail, office, industrial, and mixed-use construction. Principals with $600M+ in combined institutional project experience.",
   path: "/services/commercial-construction",
 });
 
@@ -47,7 +47,7 @@ const included = [
 ];
 
 const reasons = [
-  "Principals trained on large commercial projects at Clark Construction, with $600M+ in combined project experience",
+  "Principals trained on large-scale institutional commercial projects, with $600M+ in combined project experience",
   "Schedules planned backward from your opening day — every week of delay is rent paid and revenue lost",
   "Landlord, property management, and inspector coordination handled for you",
   "Permitting, ADA, and health department requirements resolved in preconstruction, not discovered in the field",
@@ -78,7 +78,7 @@ export default function CommercialConstructionPage() {
             <p className="text-lg text-gray-300 leading-relaxed mb-8">
               Tenant improvements, restaurant build-outs, and ground-up commercial
               projects — run by principals who built their careers on
-              institutional commercial work at Clark Construction.
+              large-scale institutional commercial work.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
