@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { trackEvent } from "@/components/GoogleAnalytics";
 
 const projectTypes = [
   { value: "residential", label: "Residential Construction" },
@@ -71,6 +72,10 @@ export default function ContactForm() {
       const data = await res.json();
       if (data.success) {
         setSubmitted(true);
+        trackEvent("generate_lead", {
+          form: "contact",
+          project_type: formData.get("project_type") ?? undefined,
+        });
       } else {
         setError(true);
       }
