@@ -38,6 +38,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Horizon Building Company" }],
   robots: { index: true, follow: true },
+  verification: {
+    google: "ObnPNMj3RjK2Ug6G1MolJfqhQygI2rByx5ORZBpe5o8",
+  },
 };
 
 export default function RootLayout({
