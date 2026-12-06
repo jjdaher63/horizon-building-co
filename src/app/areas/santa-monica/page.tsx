@@ -5,7 +5,7 @@ import { areaServiceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "General Contractor Santa Monica",
   description:
-    "Horizon Building Company is a licensed general contractor in Santa Monica specializing in luxury home construction, remodeling, and commercial build-outs in Ocean Park, Montana Ave, Main Street, and beachside neighborhoods.",
+    "Licensed Santa Monica general contractor for luxury homes, remodels and commercial build-outs, from Ocean Park to Montana Ave. Call (619) 315-1504.",
   path: "/areas/santa-monica",
 });
 

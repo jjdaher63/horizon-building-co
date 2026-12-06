@@ -5,7 +5,7 @@ import { areaServiceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "General Contractor West Hollywood",
   description:
-    "Horizon Building Company is a licensed general contractor in West Hollywood providing commercial construction, restaurant build-outs, residential remodeling, and mixed-use development along Sunset Strip, the Design District, and Melrose.",
+    "West Hollywood general contractor for restaurant build-outs, commercial construction, remodels and mixed-use projects on Sunset, Melrose and beyond.",
   path: "/areas/west-hollywood",
 });
 

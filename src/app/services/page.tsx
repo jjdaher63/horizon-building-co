@@ -3,9 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Services",
+  title: "Construction Services",
   description:
-    "Residential and commercial construction, plus development advisory, owner representation, and construction management across Los Angeles and Southern California. Over $600M in combined project experience.",
+    "Commercial and residential construction, plus development advisory, owner's representation and construction management across Los Angeles.",
   path: "/services",
 });
 

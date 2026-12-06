@@ -36,7 +36,8 @@ export default function PhotoGallery({ photos }: PhotoGalleryProps) {
           fill
           className="object-cover"
           sizes="(max-width: 1200px) 100vw, 900px"
-          priority={current === 0}
+          preload={current === 0}
+          fetchPriority={current === 0 ? "high" : "auto"}
         />
 
         {photos.length > 1 && (

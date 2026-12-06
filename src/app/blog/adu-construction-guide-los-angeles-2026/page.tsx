@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "The Complete Guide to ADU Construction in Los Angeles (2026)",
+  title: "LA ADU Construction Guide (2026)",
   description:
-    "Everything you need to know about building an ADU in Los Angeles — costs, permits, timelines, design options, and new 2026 state legislation. Expert guide from a licensed LA contractor.",
+    "Building an ADU in Los Angeles: costs, permits, timelines, design options and 2026 state law changes, from a licensed LA general contractor.",
   path: "/blog/adu-construction-guide-los-angeles-2026",
 });
 

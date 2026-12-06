@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = createMetadata({
   title: "General Contractor in Los Angeles",
   description:
-    "Horizon Building Company is a full-service general contractor in Los Angeles offering construction management, design-build, remodeling, and real estate development across Downtown, Westside, Mid-City, South LA, and the Valley.",
+    "Licensed Los Angeles general contractor for commercial build-outs, custom homes, renovations and development, from Downtown to the Westside and the Valley.",
   path: "/areas/los-angeles",
 });
 

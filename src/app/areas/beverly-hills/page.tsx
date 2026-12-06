@@ -5,7 +5,7 @@ import { areaServiceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "General Contractor Beverly Hills",
   description:
-    "Horizon Building Company is a luxury general contractor in Beverly Hills specializing in high-end residential construction, estate renovations, and custom home builds. Licensed and insured.",
+    "Luxury general contractor in Beverly Hills for custom homes, estate renovations and high-end remodels. Licensed, CSLB #1118216. Call (619) 315-1504.",
   path: "/areas/beverly-hills",
 });
 

@@ -15,8 +15,8 @@ export function createMetadata({
 }): Metadata {
   const fullTitle =
     title === "Home"
-      ? "Horizon Building Company | General Contractor & Real Estate Developer | Los Angeles, CA"
-      : `${title} | Horizon Building Company | Los Angeles`;
+      ? "Los Angeles General Contractor | Horizon Building Co."
+      : `${title} | Horizon Building Co.`;
   const url = `${BASE_URL}${path}`;
   const ogImage = image || `${BASE_URL}/opengraph-image`;
 
@@ -50,7 +50,7 @@ export const jsonLd = {
     url: BASE_URL,
     logo: `${BASE_URL}/images/logo.png`,
     description:
-      "Licensed residential and commercial general contractor and real estate development firm in Los Angeles — custom homes, renovations, multifamily, tenant improvements, and restaurant build-outs, plus development advisory and owner representation.",
+      "Licensed commercial and residential general contractor and real estate development firm in Los Angeles — custom homes, renovations, multifamily, tenant improvements, and restaurant build-outs, plus development advisory and owner representation.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Los Angeles",
@@ -58,16 +58,46 @@ export const jsonLd = {
       addressCountry: "US",
     },
     telephone: "+1-619-315-1504",
+    foundingDate: "2024-02",
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "07:00",
+      closes: "19:00",
+    },
+    knowsAbout: [
+      "Commercial construction",
+      "Tenant improvements",
+      "Restaurant build-outs",
+      "Office and retail build-outs",
+      "Luxury residential construction",
+      "ADU construction",
+      "Fire rebuilds",
+      "Construction management",
+      "Owner's representation",
+      "Development advisory",
+    ],
     email: "john@horizonbldgco.com",
     areaServed: [
-      { "@type": "City", name: "Los Angeles" },
-      { "@type": "City", name: "Santa Monica" },
-      { "@type": "City", name: "West Hollywood" },
-      { "@type": "City", name: "Silver Lake" },
-      { "@type": "City", name: "Hollywood Hills" },
-      { "@type": "City", name: "Beverly Hills" },
-      { "@type": "City", name: "Inland Empire" },
-      { "@type": "City", name: "San Fernando Valley" },
+      { "@type": "Place", name: "Los Angeles" },
+      { "@type": "Place", name: "Downtown Los Angeles" },
+      { "@type": "Place", name: "Hollywood" },
+      { "@type": "Place", name: "Hollywood Hills" },
+      { "@type": "Place", name: "West Hollywood" },
+      { "@type": "Place", name: "Beverly Hills" },
+      { "@type": "Place", name: "Santa Monica" },
+      { "@type": "Place", name: "Culver City" },
+      { "@type": "Place", name: "Bel Air" },
+      { "@type": "Place", name: "Pacific Palisades" },
+      { "@type": "Place", name: "Studio City" },
+      { "@type": "Place", name: "Sherman Oaks" },
+      { "@type": "Place", name: "Encino" },
+      { "@type": "Place", name: "Woodland Hills" },
+      { "@type": "Place", name: "Burbank" },
+      { "@type": "Place", name: "Glendale" },
+      { "@type": "Place", name: "Pasadena" },
+      { "@type": "Place", name: "San Fernando Valley" },
+      { "@type": "Place", name: "Inland Empire" },
     ],
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
@@ -83,7 +113,7 @@ export const jsonLd = {
       },
     },
     sameAs: [
-      "https://www.instagram.com/horizonbldgco",
+      "https://www.instagram.com/horizonbuildingco",
       // Add LinkedIn company page URL once created
       // Add Google Business Profile URL once verified
       // Add Houzz profile URL once created
@@ -94,3 +124,20 @@ export const jsonLd = {
     ],
   },
 };
+
+const BREADCRUMB_BASE = BASE_URL;
+
+/** BreadcrumbList JSON-LD. `items` excludes Home, which is always first. */
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+  const all = [{ name: "Home", path: "/" }, ...items];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: all.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${BREADCRUMB_BASE}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+}

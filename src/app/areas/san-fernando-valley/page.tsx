@@ -5,7 +5,7 @@ import { areaServiceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "General Contractor San Fernando Valley",
   description:
-    "Horizon Building Company is a full-service general contractor in the San Fernando Valley — Encino, Sherman Oaks, Studio City, Woodland Hills, Tarzana, and surrounding areas. Residential and commercial construction.",
+    "General contractor in the San Fernando Valley: Encino, Sherman Oaks, Studio City and Woodland Hills. Commercial and residential construction.",
   path: "/areas/san-fernando-valley",
 });
 

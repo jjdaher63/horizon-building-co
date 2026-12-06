@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata = createMetadata({
   title: "About Us",
   description:
-    "Meet the team behind Horizon Building Company. Over $600M in combined construction and development experience. Licensed Los Angeles general contractor with institutional-level construction expertise.",
+    "Meet principals John and William Daher: $600M+ in combined experience on large-scale institutional projects, now leading a licensed LA general contractor.",
   path: "/about",
 });
 

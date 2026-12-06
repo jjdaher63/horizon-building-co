@@ -5,7 +5,7 @@ import Image from "next/image";
 export const metadata = createMetadata({
   title: "Blog",
   description:
-    "Construction and real estate development insights from Horizon Building Company. Tips on permitting, ADU construction, value-add strategies, and building in Los Angeles.",
+    "Construction and development insights from Horizon Building Company: permits, ADUs, tenant improvements, budgets and building in Los Angeles.",
   path: "/blog",
 });
 

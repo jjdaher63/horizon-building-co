@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = createMetadata({
   title: "Designing a Home That Ages Gracefully",
   description:
-    "How to design a custom home in Southern California that remains functional, comfortable, and desirable for decades — from universal design principles to timeless architecture.",
+    "How to design a Southern California custom home that stays comfortable and desirable for decades, from universal design to timeless architecture.",
   path: "/blog/designing-home-that-ages-gracefully",
 });
 

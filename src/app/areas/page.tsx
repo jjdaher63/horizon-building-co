@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata = createMetadata({
   title: "Service Areas",
   description:
-    "Horizon Building Company serves Los Angeles, Santa Monica, West Hollywood, Beverly Hills, Inland Empire, San Fernando Valley, and all of Southern California. Licensed general contractor.",
+    "Horizon Building Company serves Los Angeles, Santa Monica, West Hollywood, Beverly Hills, the San Fernando Valley and the Inland Empire. CSLB #1118216.",
   path: "/areas",
 });
 

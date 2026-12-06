@@ -5,7 +5,7 @@ import { areaServiceHref } from "@/lib/services";
 export const metadata = createMetadata({
   title: "General Contractor Inland Empire",
   description:
-    "Horizon Building Company is a full-service general contractor serving the Inland Empire — Riverside, San Bernardino, Ontario, Rancho Cucamonga, and surrounding areas. Construction management, development, and renovations.",
+    "General contractor serving the Inland Empire: Riverside, San Bernardino, Ontario and Rancho Cucamonga. Construction, renovations and development.",
   path: "/areas/inland-empire",
 });
 

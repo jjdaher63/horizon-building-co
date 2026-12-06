@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Value-Add Multifamily Strategy in Southern California",
+  title: "Value-Add Multifamily Strategy, SoCal",
   description:
-    "How experienced operators identify, acquire, and reposition underperforming apartment communities in LA's competitive market. A deeper look at modern value-add investing.",
+    "How experienced operators find, buy and reposition underperforming apartment buildings in LA's competitive market. A look at modern value-add investing.",
   path: "/blog/value-add-multifamily-strategy-southern-california",
 });
 

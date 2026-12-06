@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Luxury Home General Contractor in Los Angeles: How to Choose the Right Builder",
+  title: "Choosing a Luxury Home Builder in LA",
   description:
-    "Choosing a luxury home general contractor in Los Angeles means evaluating more than price. A guide to vetting builders, understanding what separates institutional-quality contractors from the rest, and what to ask before you sign.",
+    "How to choose a luxury home general contractor in Los Angeles: vetting builders, what sets institutional-quality firms apart, and what to ask first.",
   path: "/blog/luxury-residential-home-contractor-los-angeles",
 });
 

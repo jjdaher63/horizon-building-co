@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Navigating the LA Construction Permit Process",
+  title: "LA Construction Permit Process Guide",
   description:
-    "A contractor's guide to permits, plan check, inspections, and certificate of occupancy in the City of Los Angeles. How to avoid common delays and keep your project on schedule.",
+    "A contractor's guide to LA permits, plan check, inspections and certificate of occupancy, and how to avoid the delays that stall projects.",
   path: "/blog/construction-permit-process-los-angeles",
 });
 

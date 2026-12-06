@@ -26,26 +26,26 @@ export default function Footer() {
               height={188}
               className="h-12 w-auto mb-4"
             />
-            <p className="text-gray-400 text-sm leading-relaxed mb-4">
+            <p className="text-gray-600 text-sm leading-relaxed mb-4">
               Residential and commercial general contractor and real estate
               development firm serving Los Angeles and Southern California.
               Licensed, bonded, and insured.
             </p>
-            <p className="text-gray-400 text-sm">
+            <p className="text-gray-600 text-sm">
               CA Contractor License #1118216
             </p>
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">
+            <h2 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
               Services
-            </h4>
+            </h2>
             <ul className="space-y-2">
               {services.map((s) => (
                 <li key={s.href}>
                   <Link
                     href={s.href}
-                    className="text-sm text-gray-400 hover:text-gold transition-colors"
+                    className="text-sm text-gray-600 hover:text-gold transition-colors"
                   >
                     {s.name}
                   </Link>
@@ -55,15 +55,15 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">
+            <h2 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
               Service Areas
-            </h4>
+            </h2>
             <ul className="space-y-2">
               {areas.map((a) => (
                 <li key={a.href}>
                   <Link
                     href={a.href}
-                    className="text-sm text-gray-400 hover:text-gold transition-colors"
+                    className="text-sm text-gray-600 hover:text-gold transition-colors"
                   >
                     {a.name}
                   </Link>
@@ -73,10 +73,10 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-sm font-semibold text-foreground uppercase tracking-wider mb-4">
+            <h2 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
               Contact
-            </h4>
-            <ul className="space-y-3 text-sm text-gray-400">
+            </h2>
+            <ul className="space-y-3 text-sm text-gray-600">
               <li>
                 <a href="tel:619-315-1504" className="hover:text-gold transition-colors">
                   (619) 315-1504
@@ -101,10 +101,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-gray-700 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-gray-400">
+          <p className="text-sm text-gray-600">
             &copy; {new Date().getFullYear()} Horizon Building Company. All rights reserved.
           </p>
-          <div className="flex gap-6 text-sm text-gray-400">
+          <div className="flex gap-6 text-sm text-gray-600">
             <Link href="/about" className="hover:text-gold transition-colors">About</Link>
             <Link href="/projects" className="hover:text-gold transition-colors">Projects</Link>
             <Link href="/contact" className="hover:text-gold transition-colors">Contact</Link>

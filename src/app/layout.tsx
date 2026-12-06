@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { jsonLd } from "@/lib/metadata";
 import "./globals.css";
 
@@ -63,6 +64,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
+        <BreadcrumbSchema />
         <Header />
         <main className="flex-1 pt-20">{children}</main>
         <Footer />

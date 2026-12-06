@@ -3,6 +3,7 @@ import Link from "next/link";
 import { projects } from "@/lib/projects";
 import PhotoGallery from "@/components/PhotoGallery";
 import type { Metadata } from "next";
+import { createMetadata } from "@/lib/metadata";
 
 export function generateStaticParams() {
   return projects.map((p) => ({ slug: p.slug }));
@@ -17,15 +18,20 @@ export async function generateMetadata({
   const project = projects.find((p) => p.slug === slug);
   if (!project) return {};
 
-  return {
-    title: { absolute: `${project.title} | ${project.type} | Horizon Building Company` },
-    description: `${project.title} — ${project.type} in ${project.location}. ${project.description} View project photos and details.`,
-    openGraph: {
-      title: `${project.title} | Horizon Building Company`,
-      description: project.description,
-      images: [{ url: project.coverImage }],
-    },
-  };
+  const city = project.location.replace(/, CA$/, "");
+  const titleWithCity = `${project.title}, ${city}`;
+  const descriptions = [
+    `${project.description} ${project.type} in ${city} by Horizon Building Company.`,
+    `${project.description} By Horizon Building Company, Los Angeles.`,
+    project.description,
+  ];
+
+  return createMetadata({
+    title: titleWithCity.length <= 37 ? titleWithCity : project.title,
+    description: descriptions.find((d) => d.length <= 155) ?? project.description,
+    path: `/projects/${project.slug}`,
+    image: `https://horizonbldgco.com${project.coverImage}`,
+  });
 }
 
 export default async function ProjectPage({

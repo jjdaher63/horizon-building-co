@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Construction Management",
+  title: "Construction Management Los Angeles",
   description:
-    "Expert construction management services in Los Angeles. Horizon Building Company provides site supervision, subcontractor coordination, quality control, scheduling, safety management, and budget oversight for commercial and residential projects.",
+    "Construction management in Los Angeles: site supervision, subcontractor coordination, scheduling, quality control and budget oversight.",
   path: "/services/construction-management",
 });
 

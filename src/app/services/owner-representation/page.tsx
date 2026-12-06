@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Owner Representation",
+  title: "Owner's Representative Los Angeles",
   description:
-    "Owner representation services in Los Angeles — project oversight, budget monitoring, schedule management, change order review, contractor coordination, and lender reporting for investors and private owners.",
+    "Owner's representation in Los Angeles: project oversight, budget and schedule control, change order review and lender reporting for owners and investors.",
   path: "/services/owner-representation",
 });
 

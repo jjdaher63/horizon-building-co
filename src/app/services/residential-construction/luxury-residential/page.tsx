@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Luxury Residential General Contractor",
+  title: "Luxury Home Contractor Los Angeles",
   description:
-    "Horizon Building Company builds custom luxury homes and high-end residences across Los Angeles — Hollywood Hills, Beverly Hills, Bel Air, Malibu, and the Westside. Principal-led construction with $600M+ of institutional project experience.",
+    "Custom luxury homes and high-end renovations across Los Angeles: Hollywood Hills, Beverly Hills, Bel Air and the Westside. Principal-led construction.",
   path: "/services/residential-construction/luxury-residential",
 });
 

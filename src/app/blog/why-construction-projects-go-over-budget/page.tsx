@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Why Most Construction Projects Go Over Budget",
+  title: "Why Construction Goes Over Budget",
   description:
-    "Construction budget overruns rarely come from one catastrophic mistake — they compound from incomplete scope, coordination failures, hidden conditions, and delayed decisions. Here's how to protect your project.",
+    "Budget overruns compound from incomplete scope, poor coordination, hidden conditions and late decisions. How to protect your construction project.",
   path: "/blog/why-construction-projects-go-over-budget",
 });
 

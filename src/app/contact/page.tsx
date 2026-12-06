@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import ContactForm from "./ContactForm";
 
 export const metadata = createMetadata({
-  title: "Contact",
+  title: "Contact Us",
   description:
-    "Contact Horizon Building Company to schedule a consultation. We work with property owners, developers, and investors across Los Angeles and Southern California.",
+    "Schedule a consultation with Horizon Building Company, a licensed LA general contractor for owners, developers and businesses. Call (619) 315-1504.",
   path: "/contact",
 });
 

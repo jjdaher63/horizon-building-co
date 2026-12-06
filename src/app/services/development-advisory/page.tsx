@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Development Advisory",
+  title: "Development Advisory Los Angeles",
   description:
-    "Strategic development advisory services in Los Angeles — acquisition due diligence, feasibility analysis, entitlement strategy, permit management, and design team coordination for developers and investors.",
+    "Development advisory in Los Angeles: acquisition due diligence, feasibility, entitlement strategy and permit management for developers and investors.",
   path: "/services/development-advisory",
 });
 

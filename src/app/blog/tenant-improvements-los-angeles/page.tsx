@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Tenant Improvements in Los Angeles: Planning Your Commercial Build-Out",
+  title: "Tenant Improvements in Los Angeles",
   description:
-    "For business owners planning a tenant improvement in Los Angeles, answering the right questions early prevents expensive surprises. A guide to evaluating a space, designing around your operations, and choosing the right contractor.",
+    "Planning a tenant improvement in Los Angeles? How to evaluate a space, design around your operations, and choose the right TI contractor.",
   path: "/blog/tenant-improvements-los-angeles",
 });
 

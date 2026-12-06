@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Understanding the Design Phase: The Journey from Concept to Construction",
+  title: "Understanding the Design Phase",
   description:
-    "Construction may be the most visible part of a project, but design is where it's truly created. Here's why the decisions made before the first permit is pulled determine a project's success.",
+    "Design is where a project is really created. Why the decisions made before the first permit is pulled decide a construction project's success.",
   path: "/blog/understanding-the-design-phase",
 });
 
@@ -228,9 +228,9 @@ export default function DesignPhasePost() {
           </p>
 
           <div className="mt-16 p-8 rounded-lg border border-gray-700 bg-gray-800/50 text-center">
-            <h3 className="text-xl font-bold text-foreground mb-2">
+            <h2 className="text-xl font-bold text-foreground mb-2">
               Starting a Project in Southern California?
-            </h3>
+            </h2>
             <p className="text-gray-400 mb-6">
               Horizon Building Company partners with owners and developers from
               the earliest stages of design — helping align vision, budget, and

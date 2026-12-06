@@ -6,7 +6,7 @@ import ProjectFilterGrid from "@/components/ProjectFilterGrid";
 export const metadata = createMetadata({
   title: "Projects",
   description:
-    "View Horizon Building Company's portfolio of completed construction and development projects across Los Angeles, Santa Monica, West Hollywood, and Southern California.",
+    "Completed construction and development projects by Horizon Building Company across Los Angeles, Santa Monica, West Hollywood and Southern California.",
   path: "/projects",
 });
 

@@ -6,9 +6,9 @@ import { luxuryResidentialHref } from "@/lib/services";
 import ProjectCard from "@/components/ProjectCard";
 
 export const metadata = createMetadata({
-  title: "Residential Construction Contractor Los Angeles",
+  title: "Residential Contractor in Los Angeles",
   description:
-    "Licensed residential general contractor in Los Angeles building custom and luxury homes, renovations, fire rebuilds, ADUs, townhomes, and condominiums. Principal-led, with $600M+ in combined project experience.",
+    "Licensed residential general contractor in Los Angeles for custom and luxury homes, renovations, fire rebuilds, ADUs and townhomes. Principal-led.",
   path: "/services/residential-construction",
 });
 
@@ -107,7 +107,8 @@ export default function ResidentialConstructionPage() {
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
-              priority
+              preload
+              fetchPriority="high"
             />
           </div>
         </div>

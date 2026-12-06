@@ -6,7 +6,7 @@ import { projects as allProjects } from "@/lib/projects";
 export const metadata = createMetadata({
   title: "Home",
   description:
-    "Horizon Building Company is a licensed residential and commercial general contractor in Los Angeles — custom homes, renovations, tenant improvements, and restaurant build-outs, plus development advisory. Over $600M in project experience. Call (619) 315-1504.",
+    "Licensed commercial and residential general contractor in Los Angeles: tenant improvements, restaurant build-outs, custom homes and ADUs. Call today.",
   path: "/",
 });
 
@@ -72,7 +72,9 @@ export default function HomePage() {
           alt="Luxury modern home built by Horizon Building Company in Hollywood Hills"
           fill
           className="object-cover"
-          priority
+          sizes="100vw"
+          preload
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-gray-900/85 via-gray-900/70 to-gray-900" />
         <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">
@@ -118,7 +120,7 @@ export default function HomePage() {
                 <p className="text-3xl sm:text-4xl font-bold text-gold">
                   {stat.value}
                 </p>
-                <p className="text-sm text-gray-600 mt-1">{stat.label}</p>
+                <p className="text-sm text-gray-400 mt-1">{stat.label}</p>
               </div>
             ))}
           </div>

@@ -50,7 +50,7 @@ export default function Header() {
               width={400}
               height={188}
               className="h-14 w-auto"
-              priority
+              loading="eager"
             />
           </Link>
 

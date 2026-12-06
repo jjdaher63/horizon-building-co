@@ -5,9 +5,9 @@ import { projects } from "@/lib/projects";
 import ProjectCard from "@/components/ProjectCard";
 
 export const metadata = createMetadata({
-  title: "Commercial Construction Contractor Los Angeles",
+  title: "Commercial Contractor in Los Angeles",
   description:
-    "Licensed commercial general contractor in Los Angeles for tenant improvements, restaurant build-outs, retail, office, industrial, and mixed-use construction. Principals with $600M+ in combined institutional project experience.",
+    "Licensed commercial general contractor in Los Angeles for tenant improvements, restaurant, retail and office build-outs. $600M+ institutional experience.",
   path: "/services/commercial-construction",
 });
 
@@ -102,7 +102,8 @@ export default function CommercialConstructionPage() {
               fill
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
-              priority
+              preload
+              fetchPriority="high"
             />
           </div>
         </div>

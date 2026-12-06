@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/metadata";
 import Link from "next/link";
 
 export const metadata = createMetadata({
-  title: "Wildfire Resilience in Southern California: Why Material Selection Has Become an Investment Decision",
+  title: "Wildfire-Resilient Materials in SoCal",
   description:
-    "How roofing, exterior walls, vents, and landscaping decisions affect wildfire resilience, insurance costs, and long-term asset value for Southern California property owners.",
+    "How roofing, walls, vents and landscaping choices affect wildfire resilience, insurance costs and long-term value for Southern California owners.",
   path: "/blog/wildfire-resilience-southern-california",
 });
 
